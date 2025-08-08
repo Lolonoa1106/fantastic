@@ -324,7 +324,7 @@ var et = { bounce: 0.2, delay: 0, duration: 0.4, type: "spring" },
                             name: "Docs Button",
                             variant: "a5T9vblTP",
                             width: "100%",
-                            y_FE1ngpF: "https://docs.Fantasticweb3.com",
+                            y_FE1ngpF: "https://dumpops.gitbook.io/fantastic",
                             yeUaVaHcq: "Docs",
                             ...y(
                               {
@@ -380,7 +380,7 @@ var et = { bounce: 0.2, delay: 0, duration: 0.4, type: "spring" },
                             variant: "zt4R9B6vU",
                             width: "100%",
                             y_FE1ngpF:
-                              "https://Fantastic-testnet.explorer.alchemy.com/",
+                              "https://test-fanta.vercel.app",
                             yeUaVaHcq: "Testnet",
                             ...y(
                               {
@@ -435,7 +435,7 @@ var et = { bounce: 0.2, delay: 0, duration: 0.4, type: "spring" },
                             name: "CTA Button",
                             variant: "xs4skEaAn",
                             width: "100%",
-                            y_FE1ngpF: "https://testnet.Fantasticweb3.com",
+                            y_FE1ngpF: "https://test-fanta.vercel.app",
                             yeUaVaHcq: "Launch App",
                             ...y(
                               {
